@@ -2,6 +2,8 @@
 name = "uni-redsf"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
+repository = "https://github.com/Refilewski/UNI-ReDSF"
 description = "ReDSF unified importer: turns cars of other games into mods for ReDSF"
 
 [dependencies]

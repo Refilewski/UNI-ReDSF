@@ -84,6 +84,10 @@ cargo test --release
 REDSF_AC_CAR=folder REDSF_FORZA_CAR=car.zip REDSF_FORZA360_CAR=car.zip cargo test --release
 ```
 
+## ✦ Licence
+
+[MIT](LICENSE), (c) 2026 Refilewski. Take the code, change it, use it in your own project, also a paid one. The one condition: keep the author's name and the licence text with it. This is about the code only, not about cars you convert: those belong to whoever made them. ReDSF itself has [a licence of its own](https://github.com/Refilewski/ReDSF/blob/main/rebase/LICENSE.md).
+
 ## ✦ Work of others
 
-Without the people who worked out these files before, this would not exist: [THIRD-PARTY.md](THIRD-PARTY.md). uni-ReDSF has no licence of its own yet. It is a fan project and has nothing to do with Ubisoft or the makers of the other games.
+Without the people who worked out these files before, this would not exist: [THIRD-PARTY.md](THIRD-PARTY.md). uni-ReDSF is a fan project and has nothing to do with Ubisoft or the makers of the other games.
