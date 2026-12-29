@@ -1,0 +1,15 @@
+[package]
+name = "uni-redsf"
+version = "0.1.0"
+edition = "2021"
+description = "ReDSF unified importer: turns cars of other games into mods for ReDSF"
+
+[dependencies]
+bcdec_rs = "0.2"
+flate2 = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "tga", "bmp"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+texpresso = "2"
+
+[profile.dev]
+opt-level = 2

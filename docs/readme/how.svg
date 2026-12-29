@@ -1,0 +1,36 @@
+<svg width="1200" height="306" viewBox="0 0 1200 306" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="wb" x1="0" y1="0" x2="1200" y2="306" gradientUnits="userSpaceOnUse"><stop stop-color="#0C1A21"/><stop offset="1" stop-color="#0A0D12"/></linearGradient>
+<radialGradient id="wg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1160 -10) rotate(140) scale(900 429)"><stop stop-color="#F08A1D" stop-opacity=".30"/><stop offset="1" stop-color="#F08A1D" stop-opacity="0"/></radialGradient>
+<radialGradient id="wt"><stop stop-color="#3FA7B5" stop-opacity=".30"/><stop offset="1" stop-color="#3FA7B5" stop-opacity="0"/></radialGradient>
+<pattern id="wp" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
+<clipPath id="wc"><rect width="1200" height="306" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#wc)"><rect width="1200" height="306" fill="url(#wb)"/><rect width="1200" height="306" fill="url(#wp)"/><rect width="1200" height="306" fill="url(#wg)"/><circle cx="180" cy="306" r="330" fill="url(#wt)"/>
+<rect x="40" y="28" width="250" height="42" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#3FA7B5" stroke-opacity=".7" stroke-width="1.5"/>
+<text x="165" y="55" fill="#E9EEF3" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Assetto Corsa</text>
+<path d="M290 49 C 360 49 360 153 424 153" stroke="#3FA7B5" stroke-opacity=".6" stroke-width="2"/>
+<rect x="40" y="80" width="250" height="42" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#3FA7B5" stroke-opacity=".7" stroke-width="1.5"/>
+<text x="165" y="107" fill="#E9EEF3" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">BeamNG.drive</text>
+<path d="M290 101 C 360 101 360 153 424 153" stroke="#3FA7B5" stroke-opacity=".6" stroke-width="2"/>
+<rect x="40" y="132" width="250" height="42" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#3FA7B5" stroke-opacity=".7" stroke-width="1.5"/>
+<text x="165" y="159" fill="#E9EEF3" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">GTA V, cars of mods</text>
+<path d="M290 153 C 360 153 360 153 424 153" stroke="#3FA7B5" stroke-opacity=".6" stroke-width="2"/>
+<rect x="40" y="184" width="250" height="42" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#3FA7B5" stroke-opacity=".7" stroke-width="1.5"/>
+<text x="165" y="211" fill="#E9EEF3" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Forza</text>
+<path d="M290 205 C 360 205 360 153 424 153" stroke="#3FA7B5" stroke-opacity=".6" stroke-width="2"/>
+<rect x="40" y="236" width="250" height="42" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#3FA7B5" stroke-opacity=".7" stroke-width="1.5"/>
+<text x="165" y="263" fill="#E9EEF3" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Your own .obj</text>
+<path d="M290 257 C 360 257 360 153 424 153" stroke="#3FA7B5" stroke-opacity=".6" stroke-width="2"/>
+<rect x="424" y="98" width="250" height="110" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#F08A1D" stroke-opacity=".7" stroke-width="1.5"/>
+<text x="549" y="146" fill="#FFC928" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" text-anchor="middle">uni-ReDSF</text>
+<text x="549" y="176" fill="#9FB2BD" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">shape, paint, weight, engine</text>
+<path d="M674 153H748M738 146L748 153L738 160" stroke="#F08A1D" stroke-width="2"/>
+<rect x="750" y="98" width="190" height="110" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#F08A1D" stroke-opacity=".7" stroke-width="1.5"/>
+<text x="845" y="146" fill="#E9EEF3" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">a mod</text>
+<text x="845" y="176" fill="#9FB2BD" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">.car and .specs</text>
+<path d="M940 153H1004M994 146L1004 153L994 160" stroke="#F08A1D" stroke-width="2"/>
+<rect x="1006" y="98" width="154" height="110" rx="14" fill="#FFFFFF" fill-opacity=".05" stroke="#FFC928" stroke-opacity=".7" stroke-width="1.5"/>
+<text x="1083" y="146" fill="#FFC928" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" text-anchor="middle">ReDSF</text>
+<text x="1083" y="176" fill="#9FB2BD" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">drive it</text>
+</g><rect x=".75" y=".75" width="1198.5" height="304.5" rx="25.25" stroke="#FFFFFF" stroke-opacity=".10" stroke-width="1.5"/></svg>
