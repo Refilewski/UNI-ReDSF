@@ -18,6 +18,10 @@
 - 🚧 &nbsp;**Early.** A command line program without a window; the next ReDSF release is the first one that can read its cars
 - 🤖 &nbsp;Most of the code and of this page was written by an AI (Claude) that I direct
 
+![Six converted cars standing in San Francisco in ReDSF](docs/readme/cars.jpg)
+
+<sub>Taken in ReDSF, look Modern, quality Max, not retouched. The Audi, the BMW (converted for GTA V by Dy) and the Gran Torino are mods made by other people; the two from BeamNG.drive and the Camaro come with their games. The pictures show what the importer makes; the cars themselves are not in this repository.</sub>
+
 <img src="docs/readme/how.svg" alt="Assetto Corsa, BeamNG.drive, GTA V, Forza or your own .obj go into uni-ReDSF, a mod comes out, ReDSF drives it" width="100%" />
 
 ## ✦ How to use it
@@ -61,7 +65,7 @@ What the other game says about a car is written beside it as text you can change
 
 ## ✦ Rules
 
-- You need your own copy of the game. No model, picture or sound of a game belongs in this repository.
+- You need your own copy of the game. No model, texture or sound of a game belongs in this repository; screenshots are fine.
 - Do not pass on a finished car without a yes of its author.
 - No code under the GPL is taken over.
 
